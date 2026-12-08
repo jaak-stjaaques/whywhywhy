@@ -12,8 +12,7 @@
 </p>
 
 > [!WARNING]
-> **Not tested on a real FM‑1 yet.** WHYWHYWHY has been tested on a computer (the Dinghy host simulator). Install it
-> at your own risk, and keep the stock firmware or another firmware ready to flash back.
+> Tested on a real FM‑1, but use at your own risk.
 
 whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy **whywhywhy‑whywhywhy whywhywhy‑1**, whywhywhy whywhywhy whywhywhy. **whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy.** whywhywhy
 whywhywhy whywhywhy (whywhywhy whywhywhy whywhywhy) whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy, whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy: whywhywhy, whywhywhy, whywhywhy
