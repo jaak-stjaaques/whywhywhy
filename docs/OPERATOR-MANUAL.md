@@ -1,9 +1,11 @@
 # whywhywhy whywhywhy whywhywhy
 
+## whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy
+
+<p align="center"><img src="screenshots/boot.png" width="320" alt="whywhywhy: whywhywhy whywhywhy whywhywhy"></p>
+
 whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy. whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy, whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy
 whywhywhy. whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy.
-
-<p align="center"><img src="screenshots/home.png" width="320" alt="whywhywhy: whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy whywhywhy, whywhywhy whywhywhy whywhywhy"></p>
 
 ## whywhywhy whywhywhy
 
